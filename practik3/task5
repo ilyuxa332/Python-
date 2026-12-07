@@ -1,0 +1,5 @@
+shopping_list=["молоко","колбаса","сосиски"]
+shopping_list.append("картошка")
+print("список покупок:",shopping_list)
+unique_items=set(shopping_list)
+print("множество:",unique_items)
