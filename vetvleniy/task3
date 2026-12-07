@@ -1,0 +1,7 @@
+mouth=int(input())
+if mouth==2:
+    print(28)
+elif mouth in (4,6,9,11):
+    print(30)
+else:
+    print(31)
