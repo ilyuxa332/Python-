@@ -1,0 +1,6 @@
+num1_str=input("введите первое число:")
+num2_str=input("введите второе число:")
+num1=int(num1_str)
+num2=int(num2_str)
+result=num1+num2
+print("сумма чисел:",result)
