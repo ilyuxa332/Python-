@@ -1,0 +1,5 @@
+import math
+KOL_MEST_VKUPE=4
+k=int(input("введите номер места"))
+vagon=((k-1) // KOL_MEST_VKUPE+1)
+print(f"номер вагона {vagon}")
