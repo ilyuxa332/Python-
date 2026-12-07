@@ -1,0 +1,4 @@
+ROST_VES=input("Введите ваш рост и вес:")
+weight,height=map(float,ROST_VES.split())
+IMT=weight/(height*height)
+print(f"Ваш ИМТ: {IMT:.1f}")
