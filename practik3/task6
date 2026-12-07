@@ -1,0 +1,18 @@
+name=input("Ваше имя:")
+age_str=input("Ваш возраст:")
+subjects=input("любимые предметы:")
+subgjects_str=input(age_str)
+age=int(age_str)
+subgjects=subgjects_str.split(",")
+student={
+    "name":name,
+    "age":age,
+    "subjects":subgjects
+}
+print("="*18)
+print("АНКЕТА СТУДЕНТА")
+print("="*18)
+print(f"Имя:{student['name']}")
+print(f"Возраст:{student['age']}")
+print(f"Любимые предметы:{student['subjects']}")
+print("="*18)
