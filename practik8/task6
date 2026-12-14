@@ -1,0 +1,12 @@
+import random
+secret_numb=random.randint(1,10)
+for i in range(3):
+    guess=int(input())
+    if guess==secret_numb:
+        print("угадали")
+        break
+    elif guess>secret_numb:
+        print("неверно, число меньше")
+    else:
+        print("неверно,число больше")
+    print(f"кончитлись попытки, это было число {secret_numb}")
