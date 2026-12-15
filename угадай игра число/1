@@ -1,0 +1,14 @@
+import random
+num=random.randint(1,100)
+chislo=int(input("введите число от 1 до 100:"))
+attemp=0
+while chislo != num:
+
+    attemp += 1
+    if chislo<num:
+        print("Загаданое число больше")
+    elif chislo>num:
+        print("число меньше меньше")
+    chislo=int(input("введите число:"))
+print(f"число попыток {attemp}")
+print(f"вы угадали !")
