@@ -1,0 +1,13 @@
+remaining_price=int(input("Введите цену услуги ведьмака"))
+coins_counte=0
+while remaining_price>0:
+    if remaining_price>=25:
+        remaining_price-=25
+    elif remaining_price>=10:
+        remaining_price-=10
+    elif remaining_price>=5:
+        remaining_price-=5
+    else:
+        remaining_price-=1
+    coins_counte+=1
+print(f"{coins_counte}")
