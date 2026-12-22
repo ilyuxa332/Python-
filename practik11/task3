@@ -1,0 +1,5 @@
+user_list=['admin','guest','user','bot']
+user_list[2]='moderator'
+user_list[-1]='superadmin'
+user_list.append('newbie')
+print(f"итоговый список:{user_list}")
