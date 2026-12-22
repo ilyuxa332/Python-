@@ -1,0 +1,5 @@
+price_list=[1500, 500, 2000, 3500, 1000, 4500]
+print("самый дорогой товар:",max(price_list))
+print("самый дешевый товар:",min(price_list))
+print("общая стоимость:", sum(price_list))
+print("средняя цена:",sum(price_list)/len(price_list))
